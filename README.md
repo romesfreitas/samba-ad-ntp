@@ -1,2 +1,2 @@
 # samba-ad-ntp
-Script para instalaçao e configuraçao do chrory
+Script para instalação e configuração do Chrony.
